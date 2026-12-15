@@ -1,0 +1,2 @@
+# No third-party Python packages required.
+# Python's built-in http.server serves the static app locally.
